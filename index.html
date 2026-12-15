@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Envigil: forest monitoring for India, coming soon</title>
+<meta name="description" content="Envigil brings satellite imagery, fire detections and field checks onto one map for India's forest departments. Coming soon.">
+<link rel="canonical" href="https://envigil.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Envigil">
+<meta property="og:url" content="https://envigil.in/">
+<meta property="og:title" content="Envigil: keeping watch over India's forests">
+<meta property="og:description" content="Satellite imagery, fire detections and field checks on one map. Coming soon.">
+<meta property="og:image" content="https://envigil.in/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12251b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="preload" href="/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <canvas id="canopy" aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="brand">
+      <svg viewBox="96 100 320 360" aria-hidden="true"><path fill="currentColor" d="M256 107 347 246H309L379 326H325L411 401H281V454H232V401H102L188 326H134L204 246H166Z"/></svg>
+      Envigil
+    </p>
+    <div class="pitch">
+      <h1>Keeping watch over India’s forests</h1>
+      <p class="lead">Envigil puts satellite imagery, fire detections and field checks on one map, so forest staff can see what has changed and go and look.</p>
+      <p class="soon">Coming soon</p>
+      <p class="write">Write to us at <a href="mailto:contact@envigil.in">contact@envigil.in</a></p>
+    </div>
+  </div>
+</header>
+<main>
+<section class="split">
+  <h2>What we’re building</h2>
+  <dl>
+    <div><dt>Forest change</dt><dd>Recent satellite images are compared with the same weeks of earlier years. Patches that look different become alerts to check.</dd></div>
+    <div><dt>Fire</dt><dd>Satellite fire detections are gathered through the day and grouped into incidents, placed on the division’s own map.</dd></div>
+    <div><dt>Field checks</dt><dd>Staff open an alert on their phone, walk to the patch and record what they find there.</dd></div>
+    <div><dt>Questions in plain words</dt><dd>Ask about a range or a beat. The answer comes back with a map, and with the pages of your own documents it relied on.</dd></div>
+  </dl>
+</section>
+
+<section class="compare">
+  <div class="compare-text">
+    <h2>Look at the same patch, before and after</h2>
+    <p>Drag the line across the picture. In Envigil, staff can do this with dated satellite images of a patch, from the office or standing next to it.</p>
+  </div>
+  <figure>
+    <div class="swipe" id="swipe">
+      <canvas id="before" aria-hidden="true"></canvas>
+      <canvas id="after" aria-hidden="true"></canvas>
+      <span class="tag tag-before" aria-hidden="true">Before</span>
+      <span class="tag tag-after" aria-hidden="true">After</span>
+      <span class="bar" aria-hidden="true"></span>
+      <input type="range" min="0" max="100" value="50" step="any" aria-label="Move between the before and after pictures">
+    </div>
+    <figcaption>A drawing to show the idea, not a real place or a satellite image.</figcaption>
+  </figure>
+</section>
+
+<section class="steps">
+  <h2>From a satellite image to a checked record</h2>
+  <ol>
+    <li><h3>A patch looks different</h3><p>A scan finds forest that has changed compared with earlier years, and marks its outline on the map.</p></li>
+    <li><h3>The right people hear</h3><p>Staff are told about alerts in their own area. If nobody responds, a reminder goes out.</p></li>
+    <li><h3>Someone goes to look</h3><p>The phone shows how far the patch is and gives directions. Findings and photos are saved with the location.</p></li>
+    <li><h3>An officer decides</h3><p>They see the images, the photos and the field note together, then assign more work or close the alert.</p></li>
+  </ol>
+</section>
+
+<section class="split">
+  <h2>For every post in the division</h2>
+  <dl>
+    <div><dt>In the beat</dt><dd>Open alerts listed nearest first, on a phone. Large text and a light theme made for reading in sunlight.</dd></div>
+    <div><dt>At the range</dt><dd>Serious alerts and fires at once, and a summary each morning of everything in the range.</dd></div>
+    <div><dt>In the division office</dt><dd>The whole division on one map, with alerts to assign, fire history by range, and working plans and orders to search.</dd></div>
+  </dl>
+</section>
+
+<section class="split questions">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>Can our division use it now?</summary><p>Not yet. We’re still building and testing it. When it’s ready, it will open at this address.</p></details>
+    <details><summary>Does an alert mean forest has been cleared?</summary><p>No. It means a patch looks different from the same weeks in earlier years. Early leaf fall or a fire can look much the same from above, which is why a person checks it.</p></details>
+    <details><summary>Where do the images and fire detections come from?</summary><p>Forest change uses images from the European Sentinel-2 satellites. Fire detections come from NASA’s FIRMS service.</p></details>
+    <details><summary>Will it work without a phone signal?</summary><p>Field checks will. They’re saved on the phone and sent when the connection returns. Satellite images on the map need a connection.</p></details>
+    <details><summary>Can it read our Hindi documents?</summary><p>Yes, including scanned pages and older Hindi fonts. A question asked in Hindi can also find a passage written in English.</p></details>
+    <details><summary>What comes later?</summary><p>Plantation monitoring and regular reports are planned next.</p></details>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Interested for your division?</h2>
+  <p>Write to us with a question, or to hear when Envigil opens.</p>
+  <a href="mailto:contact@envigil.in">contact@envigil.in</a>
+</section>
+</main>
+<footer>
+  <p>Envigil is being built in India for forest departments. The site will open here, at envigil.in.</p>
+</footer>
+<script src="/canopy.js" defer></script>
+</body>
+</html>
